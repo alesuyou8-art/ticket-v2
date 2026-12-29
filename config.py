@@ -154,6 +154,12 @@ QRIS_OPTIONS = [
             "&"
         ),
     },
+    {
+        "label": "QRIS Euri",
+        "description": "Bayar ke QRIS Euri",
+        "emoji": "💳",
+        "file": "qris/euri.jpg",
+    },
 ]
 
 
@@ -174,17 +180,17 @@ MAX_RATING = 5
 #
 # Angka terakhir untuk hitungan +1 (Vouch No dan status bot).
 #
-# VOUCH_COUNTER_START = 142
-#   status bot tampil 142 Vouches,
-#   vouch berikutnya menjadi #143, #144, dst.
+# VOUCH_COUNTER_START = 161
+#   status bot tampil 161 Vouches,
+#   vouch berikutnya menjadi #162, #163, dst.
 #
-# PAYMENT_COUNTER_START = 289
-#   status bot tampil 289 Payments,
-#   payment berikutnya menjadi 290, 291, dst.
+# PAYMENT_COUNTER_START = 327
+#   status bot tampil 327 Payments,
+#   payment berikutnya menjadi 328, 329, dst.
 #
 # Bot hanya MENAIKKAN counter ke angka ini kalau counter
 # di database masih lebih kecil. Kalau counter di database
 # sudah lebih besar, turunkan lewat SQL (lihat catatan).
 
-VOUCH_COUNTER_START = 142
-PAYMENT_COUNTER_START = 289
+VOUCH_COUNTER_START = 161
+PAYMENT_COUNTER_START = 327
