@@ -159,6 +159,17 @@ QRIS_OPTIONS = [
         "description": "Bayar ke QRIS Euri",
         "emoji": "💳",
         "file": "qris/euri.jpg",
+        "url": (
+            "https://cdn.discordapp.com/"
+            "attachments/"
+            "1174568110137823355/"
+            "1587529206546305125/"
+            "IMG-20261226-WA0014.jpg"
+            "?ex=6b354549"
+            "&is=6b33f3c9"
+            "&hm=59aed28640cc0682d41a438b4dd021b2f763f5a242d1ec4bd767cbbf98b134f9"
+            "&"
+        ),
     },
 ]
 
